@@ -1,0 +1,3 @@
+﻿CREATE SCHEMA [s231712]
+    AUTHORIZATION [dbo];
+
